@@ -30,17 +30,13 @@ extern "C" {
 #define TRUE 1
 #endif
 
-#if CONFIG_SOC_SERIES_NRF52X
-#define NRF52840_XXAA
-#endif
-
 #define UNUSED(X) (void)X
 #define UNUSED_PARAMETER(X) (void)X
 
 typedef void (*port_deca_isr_t)(void);
 
 void Sleep(uint32_t Delay);
-void device_init(void);
+void uwb_device_init(void);
 void reset_DWIC(void);
 void port_set_dw_ic_spi_slowrate(void);
 void port_set_dw_ic_spi_fastrate(void);

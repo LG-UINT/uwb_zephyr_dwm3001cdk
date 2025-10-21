@@ -46,6 +46,7 @@
 #include <deca_probe_interface.h>
 #include <deca_device_api.h>
 #include <port.h>
+#include <shared_defines.h>
 
 #include <zephyr/logging/log.h>
 LOG_MODULE_REGISTER(SIT_Module, LOG_LEVEL_INF);
@@ -505,7 +506,8 @@ void sit_two_device_calibration_c() {
 
 
 uint8_t sit_init() {
-	device_init();
+	
+	uwb_device_init();
 	/* Configure SPI rate, for initialize it should not faster than 7 MHz */
 	port_set_dw_ic_spi_slowrate();
 	

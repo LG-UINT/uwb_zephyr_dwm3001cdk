@@ -113,5 +113,8 @@ void init_device_id(void) {
 }
 
 void get_device_id(char **deviceID) {
-    *deviceID = strdup(m_deviceID);
+    *deviceID = malloc(strlen(m_deviceID) + 1);
+    if (*deviceID != NULL) {
+        strcpy(*deviceID, m_deviceID);
+    }
 }
