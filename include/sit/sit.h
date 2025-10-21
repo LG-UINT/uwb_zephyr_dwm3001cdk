@@ -42,7 +42,6 @@
 #include <zephyr/kernel.h>
 #include <deca_device_api.h>
 
-#define SPEED_OF_LIGHT 299702547
 extern uint32_t measurements;
 /***************************************************************************
 * Initilization for DW3001 -> SPI Connection, DW3000, Antenna Delay  

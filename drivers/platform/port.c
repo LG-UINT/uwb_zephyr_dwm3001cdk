@@ -20,7 +20,7 @@ void Sleep(uint32_t Delay)
 	k_msleep(Delay);
 }
 
-void device_init(void) {
+void uwb_device_init(void) {
 	dw3000_hw_init();
 	dw3000_hw_reset();
 }
